@@ -18,9 +18,16 @@ A impressão 3D FDM (Fused Deposition Modeling) é uma das técnicas mais comuns
 
 ## Materiais Comuns Usados na Impressão FDM
 
-- **PLA (Ácido Polilático):** Um dos materiais mais comuns, biodegradável e fácil de imprimir, mas com baixa resistência térmica.
-- **ABS (Acrilonitrila Butadieno Estireno):** Mais resistente e durável que o PLA, mas requer uma cama aquecida e emite vapores durante a impressão.
-- **PETG (Polietileno Tereftalato Glicol):** Combina facilidade de impressão do PLA com a resistência do ABS, sendo uma escolha popular para peças funcionais.
+Abaixo está uma tabela com as especificações dos materiais mais comuns utilizados na impressão 3D FDM, incluindo a temperatura que as peças feitas com cada material suportam:
+
+| Material | Temperatura de Impressão | Temperatura da Mesa | Resistência Térmica (peça final) | Propriedades |
+|----------|--------------------------|---------------------|----------------------------------|--------------|
+| PLA      | 180°C - 220°C             | 20°C - 60°C          | Até 60°C                         | Biodegradável, fácil de imprimir, baixa resistência térmica |
+| ABS      | 220°C - 250°C             | 80°C - 110°C         | Até 100°C                        | Resistente, durável, mas emite vapores, precisa de mesa aquecida |
+| PETG     | 220°C - 250°C             | 60°C - 80°C          | Até 80°C                         | Combina facilidade de impressão com resistência, boa para peças funcionais |
+| TPU      | 210°C - 230°C             | 30°C - 60°C          | Até 60°C                         | Flexível, resistente ao desgaste, bom para peças que exigem elasticidade |
+| Nylon    | 240°C - 270°C             | 70°C - 100°C         | Até 120°C                        | Alta resistência mecânica, boa resistência térmica e química |
+| PC       | 260°C - 310°C             | 80°C - 120°C         | Até 110°C                        | Muito resistente e durável, difícil de imprimir, excelente resistência térmica |
 
 ## Como Funciona uma Impressora FDM
 
