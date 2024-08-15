@@ -1,33 +1,22 @@
 # Manutenção da Creality K1 Max
 
-Nesta página, você encontrará uma coleção de vídeos oficiais da Creality sobre a manutenção da K1 Max. Seguir esses guias ajudará a garantir que a impressora continue funcionando de maneira eficiente e sem problemas.
+Para garantir o bom funcionamento e a longevidade da sua impressora 3D Creality K1 Max, é essencial realizar a manutenção regular. A Creality oferece uma série de vídeos oficiais que cobrem diversos aspectos da manutenção da K1 Max. Você pode acessar todos esses vídeos através do canal de suporte pós-venda da Creality no YouTube.
 
 ## Vídeos de Manutenção
 
-### Nivelamento da Mesa
+Todos os vídeos de manutenção estão disponíveis no canal oficial da Creality After-Sale. Esses vídeos incluem guias detalhados sobre:
 
-- **[Como nivelar a mesa da K1 Max](https://www.youtube.com/watch?v=link_placeholder)**
-  - Um guia passo a passo para nivelar a mesa de impressão da K1 Max, essencial para garantir a adesão da primeira camada e a qualidade geral da impressão.
+- **Nivelamento da Mesa**
+- **Limpeza do Bico**
+- **Substituição do Bico**
+- **Atualização de Firmware**
+- **Manutenção Geral e Cuidados Preventivos**
 
-### Limpeza do Bico
+### Acessar os Vídeos
 
-- **[Como limpar o bico de impressão](https://www.youtube.com/watch?v=link_placeholder)**
-  - Instruções sobre como manter o bico de impressão limpo e livre de obstruções para evitar problemas durante as impressões.
+Clique no link abaixo para acessar a coleção completa de vídeos de manutenção:
 
-### Substituição do Bico
-
-- **[Como substituir o bico de impressão na K1 Max](https://www.youtube.com/watch?v=link_placeholder)**
-  - Um vídeo detalhado mostrando como trocar o bico de impressão quando ele estiver desgastado ou danificado.
-
-### Atualização de Firmware
-
-- **[Como atualizar o firmware da K1 Max](https://www.youtube.com/watch?v=link_placeholder)**
-  - Guia sobre como manter o firmware da sua K1 Max atualizado para garantir a compatibilidade com novos materiais e funcionalidades.
-
-### Manutenção Geral
-
-- **[Manutenção geral da Creality K1 Max](https://www.youtube.com/watch?v=link_placeholder)**
-  - Dicas e truques para a manutenção regular da impressora, incluindo verificação de componentes e limpeza.
+[![Vídeos de Manutenção da Creality K1 Max](https://img.shields.io/badge/Acessar%20Vídeos%20de%20Manutenção-YouTube-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@crealityafter-sale5706/videos)
 
 ---
 
