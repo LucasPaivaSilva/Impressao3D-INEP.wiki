@@ -6,8 +6,6 @@ No laboratório, cada usuário é livre para escolher o software de CAD que pref
 
 ### Fusion 360
 
-![Fusion 360 Logo](https://www.autodesk.com/sites/default/files/public/logo/fusion360.png)
-
 O **Fusion 360** é um dos softwares de CAD mais populares e poderosos, especialmente para estudantes e pequenos negócios. A Autodesk oferece uma licença gratuita para estudantes, que inclui todas as funcionalidades avançadas do software.
 
 - **Licença Estudantil:** Disponível gratuitamente para estudantes.
@@ -17,8 +15,6 @@ O **Fusion 360** é um dos softwares de CAD mais populares e poderosos, especial
 **[Baixar Fusion 360 - Licença Estudantil](https://www.autodesk.com/education/free-software/fusion-360-for-educational-use)**
 
 ### Shapr3D
-
-![Shapr3D Logo](https://www.shapr3d.com/static/48f1d95c48b44298979c8de08f17ed67/ae557/logo.svg)
 
 O **Shapr3D** é uma alternativa interessante para quem prefere um software mais intuitivo e voltado para dispositivos móveis e tablets, como o iPad. É uma excelente opção para designers que desejam modelar de maneira rápida e eficiente em qualquer lugar.
 
@@ -30,8 +26,6 @@ O **Shapr3D** é uma alternativa interessante para quem prefere um software mais
 
 ### SolidWorks
 
-![SolidWorks Logo](https://www.solidworks.com/sites/all/themes/solidworks/images/logo-swworld.svg)
-
 O **SolidWorks** é uma ferramenta robusta amplamente utilizada na indústria para design de peças mecânicas e montagens complexas. Embora seja uma solução paga, a Dassault Systèmes oferece licenças gratuitas ou com desconto para estudantes.
 
 - **Licença Estudantil:** Disponível gratuitamente ou com desconto para estudantes.
@@ -42,8 +36,6 @@ O **SolidWorks** é uma ferramenta robusta amplamente utilizada na indústria pa
 
 ### Tinkercad
 
-![Tinkercad Logo](https://www.tinkercad.com/assets/img/tinkercad-og.png)
-
 O **Tinkercad** é uma ferramenta online gratuita e fácil de usar, ideal para iniciantes que estão começando com modelagem 3D. Ele permite criar modelos simples diretamente no navegador, sem necessidade de instalar software.
 
 - **Licença:** Gratuito para todos os usuários.
@@ -53,8 +45,6 @@ O **Tinkercad** é uma ferramenta online gratuita e fácil de usar, ideal para i
 **[Acessar Tinkercad](https://www.tinkercad.com/)**
 
 ### FreeCAD
-
-![FreeCAD Logo](https://wiki.freecadweb.org/images/3/39/Freecad-logo-color.png)
 
 O **FreeCAD** é um software de código aberto que oferece ferramentas avançadas de modelagem 3D. Ele é ideal para usuários que preferem uma solução livre e customizável, com uma forte comunidade de desenvolvedores.
 
