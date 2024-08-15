@@ -1,6 +1,6 @@
-# Bem-vindo à Wiki do 3D Printer Lab
+# Bem-vindo à Wiki de Impressão 3D do INEP
 
-Esta Wiki serve como uma fonte centralizada de informações e recursos para a impressora 3D FDM do laboratório INEP. Explore as seções abaixo para aprender mais sobre impressão 3D, nosso hardware, softwares utilizados e links úteis para aprofundar seus conhecimentos.
+Esta Wiki serve como uma fonte centralizada de informações e recursos para a impressora 3D FDM do laboratório INEP. Explore as seções abaixo para aprender mais sobre impressão 3D, nosso hardware, softwares utilizados, manutenção e links úteis para aprofundar seus conhecimentos.
 
 ## Seções
 
@@ -10,6 +10,7 @@ Esta Wiki serve como uma fonte centralizada de informações e recursos para a i
 - [Software: Slicer](./Software-Slicer)
 - [Software: CADs](./Software-CADs)
 - [Links Úteis](./Links-Úteis)
+- [Manutenção da Creality K1 Max](./Manutenção-da-Creality-K1-Max)
 
 ---
 
