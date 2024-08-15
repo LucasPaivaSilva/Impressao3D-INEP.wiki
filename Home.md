@@ -1,6 +1,6 @@
-# Bem-vindo à Wiki de impressão 3D do INEP
+# Bem-vindo à Wiki do 3D Printer Lab
 
-Esta Wiki serve como uma fonte centralizada de informações e recursos para a impressora 3D FDM do INEP. Explore as seções abaixo para aprender mais sobre impressão 3D, nosso hardware, e os softwares utilizados no processo.
+Esta Wiki serve como uma fonte centralizada de informações e recursos para a impressora 3D FDM do laboratório INEP. Explore as seções abaixo para aprender mais sobre impressão 3D, nosso hardware, softwares utilizados e links úteis para aprofundar seus conhecimentos.
 
 ## Seções
 
@@ -9,6 +9,7 @@ Esta Wiki serve como uma fonte centralizada de informações e recursos para a i
 - [Nosso Hardware](./Nosso-Hardware)
 - [Software: Slicer](./Software-Slicer)
 - [Software: CADs](./Software-CADs)
+- [Links Úteis](./Links-Úteis)
 
 ---
 
